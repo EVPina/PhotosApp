@@ -2,3 +2,31 @@
 /backend/node_modules
 /backend/prisma/migrations
 /node_modules
+# Dependencias
+node_modules/
+
+# Artefactos de compilación
+dist/
+build/
+
+# Prisma Client generado
+src/generated/
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Cobertura de tests
+coverage/
+
+# Caché de TypeScript
+*.tsbuildinfo
