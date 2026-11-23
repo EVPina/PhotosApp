@@ -33,8 +33,8 @@ export class AuthController {
             const {user, token, refreshToken} = await this.loginUser.execute({ email, password });
             const isProduction = process.env.NODE_ENV === 'production';
 
-            res.cookie('accessToken', token, { httpOnly: true, secure: isProduction, sameSite: 'none' , maxAge: 15*60*1000  });
-            res.cookie('refreshToken', refreshToken, { httpOnly: true, secure: isProduction, sameSite: 'none', path: '/api/auth/refresh' , maxAge: 7*24*60*60*1000});
+            res.cookie('accessToken', token, { httpOnly: true, secure: isProduction, sameSite: isProduction ? 'none' as const : 'lax' as const, maxAge: 15*60*1000  });
+            res.cookie('refreshToken', refreshToken, { httpOnly: true, secure: isProduction, sameSite: isProduction ? 'none' as const : 'lax' as const, path: '/api/auth/refresh' , maxAge: 7*24*60*60*1000});
            
             res.status(200).json({ user: { id: user.id, email: user.email} });
         } catch (error) {
@@ -56,7 +56,7 @@ export class AuthController {
       res.cookie('accessToken', accessToken, {
         httpOnly: true,
         secure: isProduction,
-        sameSite: 'none',
+        sameSite: isProduction ? 'none' as const : 'lax' as const,
         maxAge: 15 * 60 * 1000,
       });
 
