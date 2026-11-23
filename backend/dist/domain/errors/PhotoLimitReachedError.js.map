@@ -1,0 +1,1 @@
+{"version":3,"file":"PhotoLimitReachedError.js","sourceRoot":"","sources":["../../../src/domain/errors/PhotoLimitReachedError.ts"],"names":[],"mappings":";;;AAAA,4BAAoC,SAAQ,KAAK;IAC7C,YAAY,OAAc;QACtB,KAAK,CAAC,OAAO,CAAC,CAAC;QACf,IAAI,CAAC,IAAI,GAAG,2BAA2B,CAAC;IAC5C,CAAC;CACJ"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"Application_GetUserAlbums.js","sourceRoot":"","sources":["../../../src/application/albums/Application_GetUserAlbums.ts"],"names":[],"mappings":";;;AAEA;IACwB,eAAe;IAAnC,YAAoB,eAAiC;+BAAjC,eAAe;IACnC,CAAC;IAED,KAAK,CAAC,OAAO,CAAC,MAAa;QAEvB,OAAO,IAAI,CAAC,eAAe,CAAC,YAAY,CAAC,MAAM,CAAC,CAAC;IACrD,CAAC;CACJ"}

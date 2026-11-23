@@ -1,0 +1,1 @@
+{"version":3,"file":"AlbumTitleAlreadyExistsError.js","sourceRoot":"","sources":["../../../src/domain/errors/AlbumTitleAlreadyExistsError.ts"],"names":[],"mappings":";;;AAAA,kCAA0C,SAAQ,KAAK;IACrD,YAAY,OAAO,GAAG,mCAAmC;QACvD,KAAK,CAAC,OAAO,CAAC,CAAC;QACf,IAAI,CAAC,IAAI,GAAG,8BAA8B,CAAC;IAC7C,CAAC;CACF"}

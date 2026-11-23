@@ -1,0 +1,1 @@
+{"version":3,"file":"AlbumLimitReachedError.js","sourceRoot":"","sources":["../../../src/domain/errors/AlbumLimitReachedError.ts"],"names":[],"mappings":";;;AAAA,4BAAoC,SAAQ,KAAK;IAChD,YAAY,OAAO,GAAqB,6BAA6B;QACjE,KAAK,CAAC,OAAO,CAAC,CAAC;QACf,IAAI,CAAC,IAAI,GAAG,6BAA6B,CAAC;IAC5C,CAAC;CACH"}
