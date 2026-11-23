@@ -75,8 +75,12 @@ const app: Application = express();
 
 setupSwagger(app);
 
+const allowedOrigins = process.env.CORS_ORIGIN
+  ? [process.env.CORS_ORIGIN]
+  : ['http://localhost:5173', 'http://localhost:3001'];
+
 // 6. Middlewares globales
-app.use(cors({ origin: config.corsOrigin, credentials: true }));
+app.use(cors({ origin: allowedOrigins, credentials: true }));
 app.use(cookieParser());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
