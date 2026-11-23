@@ -27,7 +27,7 @@ export class Config_Development implements AppConfig {
       cloudinaryFolder: process.env.CLOUDINARY_FOLDER || 'PhotoApp',
     };
     this.corsOrigin = process.env.CORS_ORIGIN || 'http://localhost:5173';
-    this.isProduction = false;
+    this.isProduction = process.env.NODE_ENV === 'production';
   }
 }
 

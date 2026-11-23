@@ -81,6 +81,9 @@ app.use(cookieParser());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
+console.log('🔍 CORS_ORIGIN configurado:', config.corsOrigin);
+console.log('🔍 NODE_ENV:', process.env.NODE_ENV);
+
 // 7. Montar rutas
 app.use('/api/auth', authRoutes(authController));
 app.use('/api/albums', albumRoutes(albumController));
