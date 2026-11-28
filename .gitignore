@@ -1,4 +1,5 @@
 .env
+.env.*
 /backend/node_modules
 /backend/prisma/migrations
 /node_modules
